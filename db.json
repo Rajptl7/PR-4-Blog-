@@ -1,0 +1,35 @@
+
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Aarav Shah",
+      "email": "aarav@example.com",
+      "password": "123456",
+      "bio": "I enjoy writing about technology."
+    }
+  ],
+  "posts": [
+    {
+      "id": "101",
+      "title": "My First Blog",
+      "content": "Welcome to my first blog. Writing is a good way to share ideas and learn new things. Start with small steps and keep practising every day.",
+      "tags": ["Learning", "Life"],
+      "authorId": "1",
+      "authorName": "Aarav Shah",
+      "createdAt": "2026-12-18",
+      "likes": []
+    },
+    {
+      "id": "102",
+      "title": "Why I Started Learning React",
+      "content": "React helps us build websites using small parts called components. We can reuse these components and make our code easier to manage.",
+      "tags": ["React", "Coding"],
+      "authorId": "1",
+      "authorName": "Aarav Shah",
+      "createdAt": "2026-12-19",
+      "likes": []
+    }
+  ],
+  "comments": []
+}
